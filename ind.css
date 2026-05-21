@@ -1,0 +1,97 @@
+*{
+  margin: 0;padding: 0;box-sizing: border-box;font-family: 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body{
+  background-color: rgb(89, 78, 78);
+}
+
+.container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(0, 0, 0);
+}
+.logo{
+  margin-left: 10%;
+}
+h1{
+  color: white;
+}
+span{
+  color: rgb(255, 0, 0);
+}
+
+.navbar a{
+  margin: 15px;
+  font-weight: 700;
+  font-size: 17px;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+
+.btm{
+  margin-right: 10%;
+}
+button{
+  border: 0;
+  width: 80px;
+  padding: 6px;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 700;
+  background-color: red;
+}
+
+
+.fom{
+  background: url(first.jpg) rgba(0,0,0,0.01);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.temp{
+  margin-left: 10%;
+  margin-right: 100px;
+}
+.temp h2{
+  font-size: 30px;
+}
+.temp h1{
+  font-size: 50px;
+}
+.temp .hot{
+    padding: 10px;
+}
+.temp .pot{
+  color: rgb(0, 0, 0);
+  font-weight: 700;
+  padding: 8px;
+}
+.temp .mot{
+  color: rgb(8, 26, 41);
+  font-size: 21px;
+  padding: 10px;
+}
+.temp .nato{
+  font-size: 40px;
+
+}
+.temp .okk{
+  padding: 10px;
+  margin: 10px;
+  color: rgb(255, 255, 255);
+}
+
+
+.image img{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin-right: 20%;
+  /* object-fit: con; */
+}
